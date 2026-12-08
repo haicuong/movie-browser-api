@@ -7,3 +7,4 @@ coverage/
 src/sandbox
 .vitest/
 .neon
+src/prisma/generated/

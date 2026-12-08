@@ -5,7 +5,6 @@ import neonConfig from "./neon.js";
 
 dotenv.config({ path: [".env.local", ".env"], quiet: true });
 
-// Migrations require a direct (non-pooled) Neon connection string.
 const { postgres } = parseEnv(neonConfig, ["DATABASE_URL_UNPOOLED"]);
 
 export default defineConfig({
